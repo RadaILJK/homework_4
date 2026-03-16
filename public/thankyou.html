@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Я - студентка ВШЭ! (главная страница)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" href="favicon.ico">
+	<link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a:active {
+            color: rgb(255, 0, 157);
+        }
+
+		main {
+			margin-top: 120px;
+		}
+
+		.header_div {
+			width: 100vw; 
+			border: 0; 
+			display: flex; 
+			flex-wrap: nowrap; 
+			background: url('img/bg.gif');
+			position:fixed;
+			top: 1px;
+			left: 1px; 
+		} 
+
+		a {
+			font-family:serif; 
+			color:#fff598; 
+			font-size:25px; 
+			text-decoration:none; 
+			font-style:italic !important; 
+			font-weight:bold;
+		}
+    </style>
+</head> 
+
+<body>
+
+    <header>
+		<div class="header_div" >
+
+			<div width=102 style="display:block; width:100px">&nbsp;</div>
+			<div valign=top style="display:block;" ><a href="https://hse.ru"><IMG alt="Вышка"  src="img/vshe.png" style="width:100px"></a></div>
+			<div valign=bottom style="display:block;">
+				<nav>
+						<a href="index.html" id="active_link">Обо мне</a> 
+						:: 
+						<a href="contact.html">Обратная связь</a>
+				</nav> 
+			</div>
+
+		</div>
+
+	</header>
+
+    <main>
+        <div style="display: flex; flex-wrap: nowrap; width:100%; padding-right:100px; box-sizing: border-box;" id="a">
+
+            <div style="display:block; width:50px">&nbsp;</div>
+            
+            <div style="padding:20px; display:block;">  
+                <h1>Спасибо за обращение!</h1>
+                      
+    
+
+<p>Большое спасибо за заполнение формы, я обязательно вам отвечу!</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Рада Лихачева, <time id="currentYear">2026</time> год
+        <p align=right><em><a href="contact.html">Написать мне</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</em></p>
+    </footer>
+
+	<script>
+        document.getElementById('currentYear').innerText = new Date().getFullYear();
+    </script>
+
+</body>
+</html>

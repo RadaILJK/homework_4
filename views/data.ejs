@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Полученные сообщения</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    body { padding: 20px; background: #f5f5f5; font-family: Verdana, sans-serif; }
+    .container { max-width: 900px; margin: 0 auto; }
+    h1 { color: #333; }
+    .back-link { display: inline-block; margin-bottom: 20px; color: #667eea; }
+    .contact-card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .contact-card h3 { margin-top: 0; color: #667eea; }
+    .field { margin: 8px 0; }
+    .label { font-weight: bold; color: #555; }
+    .date { color: #999; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <a href="/" class="back-link">← На главную</a>
+    <h1>📩 Полученные сообщения</h1>
+    
+    <% if (contacts.length === 0) { %>
+      <p>Пока нет сообщений</p>
+    <% } else { %>
+      <% contacts.forEach(function(c) { %>
+        <div class="contact-card">
+          <h3><%= c.user_name || 'Аноним' %></h3>
+          <div class="field"><span class="label">Telegram:</span> <%= c.user_tg || '-' %></div>
+          <div class="field"><span class="label">Email:</span> <%= c.user_email || '-' %></div>
+          <div class="field"><span class="label">Телефон:</span> <%= c.user_phone || '-' %></div>
+          <div class="field"><span class="label">Цель:</span> <%= c.message_subject || '-' %></div>
+          <div class="field"><span class="label">Сообщение:</span> <%= c.user_message || '-' %></div>
+          <div class="field"><span class="label">Приоритет:</span> <%= c.wait || '-' %></div>
+          <div class="field"><span class="label">Мнение о сайте:</span> <%= c.opinion ? c.opinion.join(', ') : '-' %></div>
+          <div class="date">📅 <%= new Date(c.date).toLocaleString('ru-RU') %></div>
+        </div>
+      <% }); %>
+    <% } %>
+  </div>
+</body>
+</html>

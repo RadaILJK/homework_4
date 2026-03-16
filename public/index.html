@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Я - студентка ВШЭ! (главная страница)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="favicon.ico" />
+	<link rel="stylesheet" href="style.css"  type="text/css" />
+	<link rel="stylesheet" href="leaflet.css"  type="text/css" />
+	
+<style>
+ 
+#map {width: 600px; height: 400px; }
+ 
+</style>
+
+<script src="leaflet.js"></script>
+
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        nav a:active {
+            color: rgb(255, 0, 157);
+        }
+
+		main {
+			margin-top: 120px;
+		}
+
+		.header_div {
+			width: 100vw; 
+			border: 0; 
+			display: flex; 
+			flex-wrap: nowrap; 
+			background: url('img/bg.gif');
+			position:fixed;
+			top: 1px;
+			left: 1px; 
+		} 
+
+		a {
+			font-family:serif; 
+			color:#fff598; 
+			font-size:25px; 
+			text-decoration:none; 
+			font-style:italic !important; 
+			font-weight:bold;
+		}
+    </style>
+</head> 
+
+<body>
+	<header>
+		<div class="header_div" >
+
+			<div width=102 style="display:block; width:100px">&nbsp;</div>
+			<div valign=top style="display:block;" ><a href="https://hse.ru"><IMG alt="Вышка"  src="img/vshe.png" style="width:100px"></a></div>
+			<div valign=bottom style="display:block;">
+				<nav>
+						<a href="index.html" id="active_link">Обо мне</a> 
+						:: 
+						<a href="contact.html">Обратная связь</a>
+				</nav> 
+			</div>
+
+		</div>
+
+	</header> 
+    <main>
+        <div style="display: flex; flex-wrap: nowrap; width:100%; padding-right:100px; box-sizing: border-box;" id="a">
+
+            <div style="display:block; width:50px">&nbsp;</div>
+            
+            <div style="padding:20px; display:block;">  
+                <h1>Я - студентка ВШЭ!</h1>
+                      
+                <article>
+				
+					<figure>
+						<img src="img/me.jpg" alt="Мое фото" title="eto_ya">
+					</figure>
+				
+                    <section>
+                        <p>
+                            Привет, дорогие друзья! Меня зовут Рада и я уже четвертый год учусь в Высшей Школе Экономики (ВШЭ) на программе 
+                            <span style="color: #003366; font-weight: bold;">"Прикладная математика"</span>.
+                        </p>
+                        <p>
+                            За время учебы у меня получилось попробовать различные направления прикладной математики и остановиться на анализе данных и машинном обучении. 
+                            Я люблю обучать модели и всегда радуюсь за них, когда они на моих глазах становятся чуть-чуть умнее.
+                        </p>
+                    </section>
+					<section>
+						<h2>Учеба в Вышке</h2>
+
+						<p>Словарик для первокурсника:</p>
+						<dl>
+							<dt style="float: left; clear: left; font-weight: bold; margin-right: 5px;">Дедлайн</dt>
+							<dd style="margin: 0;">— страшное время сдачи домашки.</dd>
+							
+							<dt style="float: left; clear: left; font-weight: bold; margin-right: 5px; margin-top: 5px;">Кредит</dt>
+							<dd style="margin: 0; margin-top: 5px;">— единица измерения трудоемкости предмета.</dd>
+						</dl>
+
+
+						
+						<p>Программа обучения состояит из нескольких направлений:</p>
+						<ol>
+							<li>Основная программа (Major)</li>
+							<li>Майнор</li>
+							<li>Факультативы</li>
+						</ol>
+
+						<p>Каждый студент может самостоятельно выбрать любой майнор и получить микродигри (диплом о повышении квалификации), а также факультативы. 
+							Однако необходимо следить за количеством набранных крЕдитов, чтобы потом не пришлось оплачивать лишнее. 
+							К тому же иногда пар и так достаточно, так что стоит сразу корректно рассчитать свои силы. </p>
+
+						<p>Например, мое расписание в рандомную субботу на 4 курсе:</p>
+						<table border="1" cellpadding="5" style="border-collapse: collapse; width: 70%; margin-bottom: 20px; background: #fff7cf;">
+							<thead>
+								<tr>
+									<th>Время</th>
+									<th>Предмет</th>
+								</tr>
+							</thead>
+							<tbody>
+								<tr>
+									<td>09:30 - 10:50</td>
+									<td>Веб-программирование</td>
+								</tr>
+								<tr>
+									<td>11:10 - 12:30</td>
+									<td>Веб-программирование</td>
+								</tr>
+								<tr>
+									<td>13:00 - 14:20</td>
+									<td>Основы тензорного анализа и дифференциальной геометрии</td>
+								</tr>
+								<tr>
+									<td>14:40 - 16:00</td>
+									<td>Основы тензорного анализа и дифференциальной геометрии</td>
+								</tr>
+								<tr>
+									<td>16:20 - 17:40</td>
+									<td>Теория управления</td>
+								</tr>
+								<tr>
+									<td>19:40 - 21:00</td>
+									<td>Правовая грамотность</td>
+								</tr>
+							</tbody>
+						</table>	
+					</section>
+
+                    <section>
+                        <h2>Внеучебка</h2>
+                        <p>
+                            Помимо основных пар в Вышке есть очень много различных внеучебных занятий и клубов по интересам. 
+                            Больше о них можно узнать в телеграмм-каналах.
+                        </p>
+                    </section>
+                </article>
+				
+				
+				<article>
+				<h2>Где Вышка?</h2>
+				<p>Моя Вышка - это здесь:</p>
+				
+<!-- карта -->
+
+<div id="map"></div>
+ 
+<script type='text/javascript'>
+ 
+//Определяем карту, координаты центра и начальный масштаб
+var map = L.map('map').setView([55.803474, 37.409846], 12);
+ 
+//Добавляем на нашу карту слой OpenStreetMap
+L.tileLayer('http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a rel="nofollow" href="http://osm.org/copyright">OpenStreetMap</a> contributors'
+}).addTo(map);
+ 
+</script>
+
+<!-- / карта -->
+
+				</article>
+				
+
+                <aside style="background-color: rgba(255, 255, 255, 0.3); padding: 10px; width: 500px; margin-top: 20px; border: #000000 1px solid; border-radius:10px">
+                    <h3>Полезные ссылки</h3>
+                    <ul>
+                        <li><a href="https://hse.ru"  style="color: #1261b0">Сайт ВШЭ</a></li>
+                        <li class="tr"><a href="https://www.hse.ru/ba/am/" style="color: #003366">Сайт Прикладной математики</a></li>
+						<li class="mn"><a href="https://t.me/vneychebka" style="color: #002447">ТГК Внеучебки</a></li>
+                    </ul>
+
+                    <details>
+                        <summary style="cursor: pointer; color: blue;">Мой статус (нажми)</summary>
+                        <p>Студентка <data value="4">4 курса</data></p>
+                    </details>
+
+                    <dialog open style="position: static; display: block; margin-top: 10px; border: 1px dashed gray; font-size: 0.8em;">
+                        ⚠️ Сайт создан в учебных целях и не имеет никакого отношения в НИУ ВШЭ
+                    </dialog>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        &copy; Рада Лихачева, <time id="currentYear">2026</time> год
+        <p align=right><em><a href="contact.html">Написать мне</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</em></p>
+    </footer>
+
+	<script>
+        document.getElementById('currentYear').innerText = new Date().getFullYear();
+    </script>
+
+</body>
+</html>
